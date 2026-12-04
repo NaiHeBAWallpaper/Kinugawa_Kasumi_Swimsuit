@@ -1,3 +1,5 @@
+![Kinugawa Kasumi (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Kinugawa Kasumi (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
